@@ -1,0 +1,12 @@
+export { accountDescription } from './account';
+export { alertingDescription } from './alerting';
+export { analyticsDescription } from './analytics';
+export { billingDescription } from './billing';
+export { buildDescription } from './build';
+export { codepushDescription } from './codepush';
+export { crashDescription } from './crash';
+export { distributeDescription } from './distribute';
+export { errorsDescription } from './errors';
+export { exportDescription } from './export';
+export { gdprDescription } from './gdpr';
+export { testDescription } from './test';
